@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/vidhyah/static/css/main.08143fbe.css",
+    "main.js": "/vidhyah/static/js/main.bfbc277f.js",
+    "static/js/453.602765c2.chunk.js": "/vidhyah/static/js/453.602765c2.chunk.js",
+    "static/media/sum1.jpg": "/vidhyah/static/media/sum1.20d029a5ae9cc03e5545.jpg",
+    "index.html": "/vidhyah/index.html",
+    "main.08143fbe.css.map": "/vidhyah/static/css/main.08143fbe.css.map",
+    "main.bfbc277f.js.map": "/vidhyah/static/js/main.bfbc277f.js.map",
+    "453.602765c2.chunk.js.map": "/vidhyah/static/js/453.602765c2.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.08143fbe.css",
+    "static/js/main.bfbc277f.js"
+  ]
+}
